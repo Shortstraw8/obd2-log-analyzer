@@ -25,7 +25,7 @@ TEMPERATURE = 0          # 0 = most repeatable, higher = more varied
 THINK = False
 
 # ---- Rules of thumb. These are the numbers to defend or change. ----
-TRIM_LIMIT = 10.0        # % total trim (short + long) worth investigating
+TRIM_LIMIT = 50.0        # % total trim (short + long) worth investigating
 TRIM_WATCH = 5.0         # % total trim to mention, but not flag
 WARM_C = 71.0            # 160 F: treat fuel trims as meaningful above this
 THERMOSTAT_C = 77.0      # 170 F: should be exceeded after a long drive
