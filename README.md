@@ -79,5 +79,5 @@ identical, so this is closer to 10 separate checks than 30.
 
 ## Credits
 
-Built with help from an AI assistant. I ran it, tested it on my own vehicles, and
+Built with help from an local AI assistant. I ran it, working to test it on my own vehicles, and
 traced and fixed the driver crash on my server.
