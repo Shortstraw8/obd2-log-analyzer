@@ -111,7 +111,10 @@ def seconds(text):
 
 
 def load(path):
-    with open(path, newline="", encoding="utf-8-sig", errors="replace") as f:
+    with open(path, "rb") as f:
+        start =f.read(2)
+    encoding = "utf-16" if start in (b"\xff\xfe", b"\xfe\xff") else "utf-8-sig"
+    with open(path, newline="", encoding=encoding, errors="replace") as f:
         table = list(csv.reader(f))
     for i, cells in enumerate(table[:15]):
         cols = {}
