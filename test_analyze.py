@@ -75,6 +75,18 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(rows), 1200)
         self.assertLess(max(r["o2_b1s1"] for r in rows), 1.0)
 
+    def test_utf_export(self):
+        path = drive()
+        with open(path, encoding="utf-8" ) as f:
+            text = f.read()
+        with open(path, "w", encoding="utf-16") as f:
+            f.write(text)
+        try:
+            rows = a.load(path)[0]
+        finally:
+            os.unlink(path)
+        self.assertEqual(len(rows), 1200
+                         )
     def test_mixed(self):
         self.assertIn("lean in one state", run(idle=15, cruise=-15)[1])
 
